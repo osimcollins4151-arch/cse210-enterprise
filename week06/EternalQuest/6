@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "Score": 166,
+  "Goals": [
+    {
+      "Type": "Eternal",
+      "Name": "Say the little office the \\Immaculate Virgin Mary",
+      "Description": "Its  a prayer that is said every three hours from 3.00am to 9.00pm",
+      "Points": 7,
+      "IsComplete": null,
+      "Target": null,
+      "CompletionCount": null,
+      "BonusPoints": null
+    },
+    {
+      "Type": "Checklist",
+      "Name": "Angelus",
+      "Description": "Its a prayer that is said 6.00am, 12 noon and 6,00pm",
+      "Points": 3,
+      "IsComplete": null,
+      "Target": 3,
+      "CompletionCount": 3,
+      "BonusPoints": 150
+    },
+    {
+      "Type": "Eternal",
+      "Name": "say the little office to the Immaculate Virgin Mary",
+      "Description": "A prayer said every three hours of the day, starting at 3.00am",
+      "Points": 7,
+      "IsComplete": null,
+      "Target": null,
+      "CompletionCount": null,
+      "BonusPoints": null
+    }
+  ]
+}
